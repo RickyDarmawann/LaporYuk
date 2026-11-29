@@ -10,6 +10,7 @@ tempat sampah rusak, dll). Tugas UAS Pemrograman Terstruktur (Python).
 - [x] Progress 5: Unit test dengan unittest (tests/test_services.py)
 - [x] Progress 6: Tampilan GUI Tkinter (ui.py, main.py)
 - [x] Progress 7: Refactoring (Merge Sort, Binary Search, helper kolom) dan benchmark
+- [x] Progress 6B: UI dua tab (Mahasiswa dan Petugas dengan PIN)
 
 ## Menjalankan Unit Test
     python -m unittest discover -v
